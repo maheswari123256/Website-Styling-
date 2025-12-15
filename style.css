@@ -1,0 +1,52 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: blue;
+}
+.container{
+    width: 500px;
+    margin: 50px auto;
+    padding:30px;
+    border:none;
+    border-radius: 6px;
+    box-shadow: 0px 10px 15px red;
+    background-color: white;
+
+}
+.title{
+    color:red;
+    font-size: 32px;
+    text-shadow: 5px 5px 10px gray;
+}
+.subtitle{
+    color:gray;
+    font-size: 18px;
+}
+.btn{
+    background-color: green;
+    color:white;
+    padding:5px;
+    border:none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.btn:hover{
+    background-color: blueviolet;
+    box-shadow: 1px 1px 2px black;
+    
+}
+.btn:active{
+     background-color:yellow;
+    box-shadow: 1px 1px 2px black;
+}
+.input-box{
+    width:100%;
+    padding: 5px 5px;
+    margin: 8px auto;
+}
+.input-box:focus{
+    border:2px solid green;
+    outline:none;
+    box-shadow: 2px 2px 5px green;
+}
